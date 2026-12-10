@@ -1,0 +1,6 @@
+# Extended higher-prefix replay
+
+- `node A292569_four_digits.cjs`: all 178,652,800 padded decimal words containing at most four distinct digits (10, 45,990, 6,717,600, 171,889,200 by digit count). It found and independently rechecked witnesses for all 2,578,728,969 sufficient tests. No failures, no exhaustive-pool fallbacks. Stream SHA-256: `623c529eb507fdaacd59d03f636e9ee745df2f840598dfa48bf85a3b2177c232`. Measured JavaScript computation and verification: 138.219 seconds on the run machine.
+- `node A292569_ten_distinct.cjs`: all 3,628,800 padded words that contain each of the ten digits once, including those with leading zero. All 32,659,200 tests passed direct arithmetic verification. No failures, no exhaustive-pool fallbacks. Stream SHA-256: `9933d2afcc314e808cee71ecb7a6f2cdc7234ccbd077d2881fb841b7ed3e10a6`.
+
+These results concern disjoint families of suffixes of the higher-prefix branch of the sufficient condition in [PR #245224](https://github.com/lefttosolve2/open-math-agents/pull/245224). They total 2,611,388,169 checked tests, not counting the previously published endpoint checks (which overlap the first family). They are not Lean certifications or a proof of the entire conjecture. Digests summarize little-endian streams of witness indices; either script regenerates and independently verifies its own stream.
