@@ -1,0 +1,32 @@
+{
+  "depth": 22,
+  "inputResidues": 4194304,
+  "disjointInfiniteClasses": 36127,
+  "coveredResiduesAtDepth": 556336,
+  "countsByLeastDepth": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    2,
+    3,
+    6,
+    10,
+    17,
+    31,
+    56,
+    105,
+    194,
+    362,
+    681,
+    1287,
+    2445,
+    4678,
+    8983,
+    17266
+  ],
+  "witnessTableSha256": "3318ddc98dbf760e508301a9f80d223e94ee0157b18d230dbc624dbcac6a8310"
+}
