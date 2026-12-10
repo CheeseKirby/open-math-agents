@@ -1,0 +1,426 @@
+{
+  "missing": [],
+  "confirmed_suffixes": 10000000000,
+  "confirmed_higher_prefix_tests": 121381059609,
+  "separate_no_high_pandigital_cases": 3265920,
+  "combined_tests": 121384325529,
+  "scope": "Complete arithmetic replay of the stated sufficient conditions, not a full Lean proof.",
+  "previous_replays": [
+    {
+      "distinct_padded_digits_at_most": 4,
+      "suffixes": 178652800,
+      "tests": 2578728969,
+      "replay": "A292569_four_digits.cjs",
+      "cumulative_witness_sha256": "623c529eb507fdaacd59d03f636e9ee745df2f840598dfa48bf85a3b2177c232"
+    },
+    {
+      "distinct_padded_digits": 10,
+      "suffixes": 3628800,
+      "tests": 32659200,
+      "replay": "A292569_ten_distinct.cjs",
+      "cumulative_witness_sha256": "9933d2afcc314e808cee71ecb7a6f2cdc7234ccbd077d2881fb841b7ed3e10a6"
+    }
+  ],
+  "leading_digit_checkpoints": [
+    {
+      "distinct_padded_digits": 5,
+      "leading_digit": 0,
+      "suffixes": 128595600,
+      "tests": 1800338400,
+      "replay_file": "A292569_cover_5_completed_leading_0.json",
+      "cumulative_witness_sha256": "a8de03acc93371e5fee650a2fcc0884429a1a59e25cd9700db84e8c643a509bb"
+    },
+    {
+      "distinct_padded_digits": 5,
+      "leading_digit": 1,
+      "suffixes": 128595600,
+      "tests": 1800338400,
+      "replay_file": "A292569_cover_5_completed_leading_1.json",
+      "cumulative_witness_sha256": "fcab86b726d7f12647e9fd1cb4b20532fac18e58670b14ddfe6f3a193e58ea5a"
+    },
+    {
+      "distinct_padded_digits": 5,
+      "leading_digit": 2,
+      "suffixes": 128595600,
+      "tests": 1800338400,
+      "replay_file": "A292569_cover_5_completed_leading_2.json",
+      "cumulative_witness_sha256": "7ec91857888ed3ffd3342767328be86943ad744f6e5fe350701ea3148ea83aa3"
+    },
+    {
+      "distinct_padded_digits": 5,
+      "leading_digit": 3,
+      "suffixes": 128595600,
+      "tests": 1800338400,
+      "replay_file": "A292569_cover_5_completed_leading_3.json",
+      "cumulative_witness_sha256": "e190e46e2ee74c319551c3640eb0fe0e24f331c41987409128e020d0991d15cd"
+    },
+    {
+      "distinct_padded_digits": 5,
+      "leading_digit": 4,
+      "suffixes": 128595600,
+      "tests": 1800338400,
+      "replay_file": "A292569_cxx_fast_5_4.json",
+      "cumulative_witness_sha256": "41e5e5d2bd1b9266ab18f4e2668ebb267bc41c623add3cfc1160bce4e4fbdf71"
+    },
+    {
+      "distinct_padded_digits": 5,
+      "leading_digit": 5,
+      "suffixes": 128595600,
+      "tests": 1800338400,
+      "replay_file": "A292569_cxx_fast_5_5.json",
+      "cumulative_witness_sha256": "5f692f8f19e80c0d7bffdba2d5fb8f5b46f4333cab934db117c8e4bef52f9e16"
+    },
+    {
+      "distinct_padded_digits": 5,
+      "leading_digit": 6,
+      "suffixes": 128595600,
+      "tests": 1800338400,
+      "replay_file": "A292569_cxx_fast_5_6.json",
+      "cumulative_witness_sha256": "d3f31d8140e052336ef74d93eb8e519d75ced95b827618c7fafa2d61ef056b55"
+    },
+    {
+      "distinct_padded_digits": 5,
+      "leading_digit": 7,
+      "suffixes": 128595600,
+      "tests": 1800338400,
+      "replay_file": "A292569_cxx_fast_5_7.json",
+      "cumulative_witness_sha256": "883f914073cf5c173f62cac8250b19c9f488056bb394930fb6cc958d36d9d9de"
+    },
+    {
+      "distinct_padded_digits": 5,
+      "leading_digit": 8,
+      "suffixes": 128595600,
+      "tests": 1800338400,
+      "replay_file": "A292569_cxx_fast_5_8.json",
+      "cumulative_witness_sha256": "ad35817e35776bd85ff9ea5345a633c959185590d2bad98952123ae61f03c249"
+    },
+    {
+      "distinct_padded_digits": 5,
+      "leading_digit": 9,
+      "suffixes": 128595600,
+      "tests": 1157360400,
+      "replay_file": "A292569_cxx_fast_5_9.json",
+      "cumulative_witness_sha256": "a78477fc9b2d3651285beade09b952c51813e3a4e9b964eb9c18bb65ac136231"
+    },
+    {
+      "distinct_padded_digits": 6,
+      "leading_digit": 0,
+      "suffixes": 345144240,
+      "tests": 4486875120,
+      "replay_file": "A292569_cover_6_completed_leading_0.json",
+      "cumulative_witness_sha256": "dbb4c1ef1ae92e3050a77e55c533e21ba2cac303dcb3c5416cb40ba0ebafe6c6"
+    },
+    {
+      "distinct_padded_digits": 6,
+      "leading_digit": 1,
+      "suffixes": 345144240,
+      "tests": 4486875120,
+      "replay_file": "A292569_cxx_fast_6_1.json",
+      "cumulative_witness_sha256": "0a73f32915eb9c1e4d9c77e07998e7fcd1087564da5f2c87056051c450b62c87"
+    },
+    {
+      "distinct_padded_digits": 6,
+      "leading_digit": 2,
+      "suffixes": 345144240,
+      "tests": 4486875120,
+      "replay_file": "A292569_cxx_fast_6_2.json",
+      "cumulative_witness_sha256": "e8a71d2ff5ebdc88afe0973364247742696c9af5a19ae820f0d43d50ea8049e4"
+    },
+    {
+      "distinct_padded_digits": 6,
+      "leading_digit": 3,
+      "suffixes": 345144240,
+      "tests": 4486875120,
+      "replay_file": "A292569_cxx_fast_6_3.json",
+      "cumulative_witness_sha256": "a9b72d1c82b040d25993a31186eaf054d93596471a57e5e3ccfeb6a36452de3c"
+    },
+    {
+      "distinct_padded_digits": 6,
+      "leading_digit": 4,
+      "suffixes": 345144240,
+      "tests": 4486875120,
+      "replay_file": "A292569_cxx_fast_6_4.json",
+      "cumulative_witness_sha256": "461584d9aff62b4034c85ab9bb95635738b2652b7d720b30caa36f591f3538fe"
+    },
+    {
+      "distinct_padded_digits": 6,
+      "leading_digit": 5,
+      "suffixes": 345144240,
+      "tests": 4486875120,
+      "replay_file": "A292569_cxx_fast_6_5.json",
+      "cumulative_witness_sha256": "33b7927e8d581fc9758350d664e5fb8815747835f2a3987c8ac9f6146e8cde1b"
+    },
+    {
+      "distinct_padded_digits": 6,
+      "leading_digit": 6,
+      "suffixes": 345144240,
+      "tests": 4486875120,
+      "replay_file": "late6/A292569_cxx_fast_6_6.json",
+      "cumulative_witness_sha256": "8bff079a15477305025229d0fc6fcc7b13317789a02fecebae8a68510b9b4333"
+    },
+    {
+      "distinct_padded_digits": 6,
+      "leading_digit": 7,
+      "suffixes": 345144240,
+      "tests": 4486875120,
+      "replay_file": "late6/A292569_cxx_fast_6_7.json",
+      "cumulative_witness_sha256": "8e567e676cf001aa094c018a48fb852136ade9902d2b7da63d03a448d42e6757"
+    },
+    {
+      "distinct_padded_digits": 6,
+      "leading_digit": 8,
+      "suffixes": 345144240,
+      "tests": 4486875120,
+      "replay_file": "late6/A292569_cxx_fast_6_8.json",
+      "cumulative_witness_sha256": "544d47683728fd5f71d80865a5f524a001eb67c229e3d12b2d789d68baf05f81"
+    },
+    {
+      "distinct_padded_digits": 6,
+      "leading_digit": 9,
+      "suffixes": 345144240,
+      "tests": 3106298160,
+      "replay_file": "late6/A292569_cxx_fast_6_9.json",
+      "cumulative_witness_sha256": "657ba7e1b6b79ba1f618103b07efd338b94c1338f7a5545e15bcea2f3d65cc2e"
+    },
+    {
+      "distinct_padded_digits": 7,
+      "leading_digit": 0,
+      "suffixes": 355622400,
+      "tests": 4267468800,
+      "replay_file": "A292569_cxx_fast_7_0.json",
+      "cumulative_witness_sha256": "72a2027cbbc2e29e7b6cca522beb9b0fc35450a2e02eee8f546cb01ac07361c5"
+    },
+    {
+      "distinct_padded_digits": 7,
+      "leading_digit": 1,
+      "suffixes": 355622400,
+      "tests": 4267468800,
+      "replay_file": "A292569_cxx_fast_7_1.json",
+      "cumulative_witness_sha256": "51294830adc33b9245f447372128d6abafe91b1f5bb5c07d94eed7f9e160e1b6"
+    },
+    {
+      "distinct_padded_digits": 7,
+      "leading_digit": 2,
+      "suffixes": 355622400,
+      "tests": 4267468800,
+      "replay_file": "A292569_cxx_fast_7_2.json",
+      "cumulative_witness_sha256": "c8c8528c0f367ea80e004aeaafcbfcfce5a9b4deeb1f8afae75e9baecca1d012"
+    },
+    {
+      "distinct_padded_digits": 7,
+      "leading_digit": 3,
+      "suffixes": 355622400,
+      "tests": 4267468800,
+      "replay_file": "A292569_cxx_fast_7_3.json",
+      "cumulative_witness_sha256": "e5f3c85f068631dcb2df18c082420b2069ee9d215cd32e46f8a1b1c780de6007"
+    },
+    {
+      "distinct_padded_digits": 7,
+      "leading_digit": 4,
+      "suffixes": 355622400,
+      "tests": 4267468800,
+      "replay_file": "A292569_cxx_fast_7_4.json",
+      "cumulative_witness_sha256": "4b18194083d840f6aaa35d84fbaaeb5997c035c04f3e58483160e1576c156265"
+    },
+    {
+      "distinct_padded_digits": 7,
+      "leading_digit": 5,
+      "suffixes": 355622400,
+      "tests": 4267468800,
+      "replay_file": "mid7/A292569_cxx_fast_7_5.json",
+      "cumulative_witness_sha256": "e214a4530a56f5447d47cc897b8335eac6844060ba740dd7a2e349671e6b2b3e"
+    },
+    {
+      "distinct_padded_digits": 7,
+      "leading_digit": 6,
+      "suffixes": 355622400,
+      "tests": 4267468800,
+      "replay_file": "late7/A292569_cxx_fast_7_6.json",
+      "cumulative_witness_sha256": "22918621b0313b4280292213c68da90fdb49c92bf54d9ccb41d0adf49b05e436"
+    },
+    {
+      "distinct_padded_digits": 7,
+      "leading_digit": 7,
+      "suffixes": 355622400,
+      "tests": 4267468800,
+      "replay_file": "late7/A292569_cxx_fast_7_7.json",
+      "cumulative_witness_sha256": "79035b1c1c40be22bdc0c0c2b54a23baa6c64c25654a02cd66ff0d6b8a264659"
+    },
+    {
+      "distinct_padded_digits": 7,
+      "leading_digit": 8,
+      "suffixes": 355622400,
+      "tests": 4267468800,
+      "replay_file": "late7/A292569_cxx_fast_7_8.json",
+      "cumulative_witness_sha256": "2988c7d903664727ca33b69a7bb15d208fd6bb26d3f7a0e41a404923bd449b15"
+    },
+    {
+      "distinct_padded_digits": 7,
+      "leading_digit": 9,
+      "suffixes": 355622400,
+      "tests": 3200601600,
+      "replay_file": "last7/A292569_cxx_fast_7_9.json",
+      "cumulative_witness_sha256": "89707875b362dedc637e4b37929d5e2e13b52d9567e01090d4f75af78da2c007"
+    },
+    {
+      "distinct_padded_digits": 8,
+      "leading_digit": 0,
+      "suffixes": 136080000,
+      "tests": 1496880000,
+      "replay_file": "A292569_cxx_8_0.json",
+      "cumulative_witness_sha256": "f60dc820fb99d0f1d598606a13df275b397052dec32a8bf20bd73f37e0524062"
+    },
+    {
+      "distinct_padded_digits": 8,
+      "leading_digit": 1,
+      "suffixes": 136080000,
+      "tests": 1496880000,
+      "replay_file": "A292569_cxx_fast_8_1.json",
+      "cumulative_witness_sha256": "0b7fad743e87bd9d83b807f40cb7f3dad75340900ae28e6c6724b5677700d91d"
+    },
+    {
+      "distinct_padded_digits": 8,
+      "leading_digit": 2,
+      "suffixes": 136080000,
+      "tests": 1496880000,
+      "replay_file": "A292569_cxx_fast_8_2.json",
+      "cumulative_witness_sha256": "80f7d4c7396538e3bbbc6d74a7d7c02319f1e96a50ec755cf22faa7c794b34b5"
+    },
+    {
+      "distinct_padded_digits": 8,
+      "leading_digit": 3,
+      "suffixes": 136080000,
+      "tests": 1496880000,
+      "replay_file": "A292569_cxx_fast_8_3.json",
+      "cumulative_witness_sha256": "da585279a08b7f2413e65f99daa96072ee4cfb5eaf63b310d263e04d73cf2671"
+    },
+    {
+      "distinct_padded_digits": 8,
+      "leading_digit": 4,
+      "suffixes": 136080000,
+      "tests": 1496880000,
+      "replay_file": "A292569_cxx_fast_8_4.json",
+      "cumulative_witness_sha256": "dc442eb8d1887e1602bf599bde26a97a360167a6faf0da3e2e1030f5d062cac7"
+    },
+    {
+      "distinct_padded_digits": 8,
+      "leading_digit": 5,
+      "suffixes": 136080000,
+      "tests": 1496880000,
+      "replay_file": "mid8/A292569_cxx_fast_8_5.json",
+      "cumulative_witness_sha256": "124262704462b6e02ef6febcb0513858e0a58f851e93ca456ff4302956e2a2ae"
+    },
+    {
+      "distinct_padded_digits": 8,
+      "leading_digit": 6,
+      "suffixes": 136080000,
+      "tests": 1496880000,
+      "replay_file": "late8/A292569_cxx_fast_8_6.json",
+      "cumulative_witness_sha256": "755e7d27cc9724172f86e6ebb370c7864f19776e08e4a6b3335b5f66fe522e03"
+    },
+    {
+      "distinct_padded_digits": 8,
+      "leading_digit": 7,
+      "suffixes": 136080000,
+      "tests": 1496880000,
+      "replay_file": "late8/A292569_cxx_fast_8_7.json",
+      "cumulative_witness_sha256": "e54655e61bcd0bf8fa5c723a83c8fb3f474b67ed81dec709e5fe6a950caa75bb"
+    },
+    {
+      "distinct_padded_digits": 8,
+      "leading_digit": 8,
+      "suffixes": 136080000,
+      "tests": 1496880000,
+      "replay_file": "late8/A292569_cxx_fast_8_8.json",
+      "cumulative_witness_sha256": "edd62a9cecaa70cfc89bd641df8b7f9a5efbe5b87f58773bde41977390005ab6"
+    },
+    {
+      "distinct_padded_digits": 8,
+      "leading_digit": 9,
+      "suffixes": 136080000,
+      "tests": 1224720000,
+      "replay_file": "last8/A292569_cxx_fast_8_9.json",
+      "cumulative_witness_sha256": "9ef65202eea069e7ca05e7aa00279f83ed7bf76f83cdda49c07d6393fc6b72f3"
+    },
+    {
+      "distinct_padded_digits": 9,
+      "leading_digit": 0,
+      "suffixes": 16329600,
+      "tests": 163296000,
+      "replay_file": "A292569_cover_9_completed_leading_0.json",
+      "cumulative_witness_sha256": "18d43b5cfe6c75793baaa63d7b967598974d33f5763e17594e9d1efc3dbcefa2"
+    },
+    {
+      "distinct_padded_digits": 9,
+      "leading_digit": 1,
+      "suffixes": 16329600,
+      "tests": 163296000,
+      "replay_file": "A292569_cover_9_completed_leading_1.json",
+      "cumulative_witness_sha256": "572221ccf685ad9b64d01bf45af82a7be179c2b22ca7161c6fd6b6826f9b2fb1"
+    },
+    {
+      "distinct_padded_digits": 9,
+      "leading_digit": 2,
+      "suffixes": 16329600,
+      "tests": 163296000,
+      "replay_file": "A292569_cover_9_completed_leading_2.json",
+      "cumulative_witness_sha256": "711fffdfb89c0907202e0aa434c379956585732acbbb98fa08a18e1d42f7123a"
+    },
+    {
+      "distinct_padded_digits": 9,
+      "leading_digit": 3,
+      "suffixes": 16329600,
+      "tests": 163296000,
+      "replay_file": "A292569_cover_9_completed_leading_3.json",
+      "cumulative_witness_sha256": "b73f3971fa1a1cf97f2e0581ee2fd788e03582dc620d8912b363f31d43f6f377"
+    },
+    {
+      "distinct_padded_digits": 9,
+      "leading_digit": 4,
+      "suffixes": 16329600,
+      "tests": 163296000,
+      "replay_file": "A292569_cover_9_completed_leading_4.json",
+      "cumulative_witness_sha256": "0354bd18b1e0eb679e6b0c963599f0a1b900cfac68ea13a353c4a51b9ff7a953"
+    },
+    {
+      "distinct_padded_digits": 9,
+      "leading_digit": 5,
+      "suffixes": 16329600,
+      "tests": 163296000,
+      "replay_file": "A292569_cover_9_completed_leading_5.json",
+      "cumulative_witness_sha256": "74b46ee78b6237cd2427c10e8fe8f90a5c4637c170b988d1ccda4e84980182bf"
+    },
+    {
+      "distinct_padded_digits": 9,
+      "leading_digit": 6,
+      "suffixes": 16329600,
+      "tests": 163296000,
+      "replay_file": "late9/A292569_cxx_fast_9_6.json",
+      "cumulative_witness_sha256": "743d8d915525e30db6a3af5800c2f9abc62fbbca11f08d73c2c5f4d93e5387e1"
+    },
+    {
+      "distinct_padded_digits": 9,
+      "leading_digit": 7,
+      "suffixes": 16329600,
+      "tests": 163296000,
+      "replay_file": "late9/A292569_cxx_fast_9_7.json",
+      "cumulative_witness_sha256": "55cc794e1b29f656332335f67fc4c65b4c6d4de88dc59669177064450a64b7f9"
+    },
+    {
+      "distinct_padded_digits": 9,
+      "leading_digit": 8,
+      "suffixes": 16329600,
+      "tests": 163296000,
+      "replay_file": "late9/A292569_cxx_fast_9_8.json",
+      "cumulative_witness_sha256": "5e870db1b584199d0240f0c588d503d76f786e98596404513075eecb159b8a6d"
+    },
+    {
+      "distinct_padded_digits": 9,
+      "leading_digit": 9,
+      "suffixes": 16329600,
+      "tests": 146966400,
+      "replay_file": "late9/A292569_cxx_fast_9_9.json",
+      "cumulative_witness_sha256": "edac66eb6db65ab8128489962debcc3e1144189131ee38f84e6d5af4eaddd177"
+    }
+  ]
+}
