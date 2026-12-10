@@ -1,0 +1,5 @@
+# Fixed addend panels by padded digit set
+
+This alternative compression prototype covers all 6,763,600 padded suffixes with at most three distinct digits and their 103,524,489 carry/tail/pivot tests. It scans candidate addends from the common deterministic pool and greedily constructs a small reusable panel for each of 175 digit sets. Every claimed covered test is independently rechecked by direct decimal arithmetic. The chosen panels contribute a total of 4,492 entries (not claimed optimal or unique across panels); the largest panel has 64 entries.
+
+`A292569_small_mask_addend_panels.tsv` lists the actual digit set as a ten-bit mask, the number of suffixes, the number of applicable tests, and its panel of ten-digit pandigital addends. Compile and run the corresponding C++20 source with `g++ -std=c++20 -O3 A292569_small_mask_addend_panels.cpp -lcrypto -o a292569_mask_panels && ./a292569_mask_panels`. Output TSV SHA-256: `43d203776c7195452a59d2764e6a8520978dc2bd198e04417e3931b588005032`. This is a smaller input to a future formal coverage checker, not a Lean proof of this larger subdomain.
