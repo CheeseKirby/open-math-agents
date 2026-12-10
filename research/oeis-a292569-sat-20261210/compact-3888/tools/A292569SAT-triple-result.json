@@ -1,0 +1,90 @@
+{
+  "prefixes": [
+    "962740",
+    "047269",
+    "246790"
+  ],
+  "inputs": 3888,
+  "candidates": 8192,
+  "panel": [
+    2637159480,
+    8946721530,
+    1043962857,
+    5086239471,
+    3025814697,
+    4163725890
+  ],
+  "gains": [
+    1461,
+    1325,
+    683,
+    302,
+    115,
+    2
+  ],
+  "elapsedMs": 1888,
+  "generations": [
+    {
+      "f": "A292569SAT-triple-all-base",
+      "vars": 333,
+      "clauses": 1982,
+      "bytes": 25386,
+      "audit": {
+        "coveredByPrefix": [
+          1296,
+          1296,
+          1296
+        ],
+        "miss": []
+      }
+    },
+    {
+      "f": "A292569SAT-triple-all-reduced",
+      "vars": 93,
+      "clauses": 448,
+      "bytes": 5194,
+      "audit": {
+        "coveredByPrefix": [
+          1296,
+          1296,
+          1296
+        ],
+        "miss": []
+      }
+    },
+    {
+      "f": "A292569SAT-triple-minus-base",
+      "vars": 281,
+      "clauses": 1658,
+      "bytes": 21015,
+      "audit": {
+        "coveredByPrefix": [
+          1296,
+          1296,
+          1294
+        ],
+        "miss": [
+          "9977246790",
+          "9979246790"
+        ]
+      }
+    },
+    {
+      "f": "A292569SAT-triple-minus-reduced",
+      "vars": 81,
+      "clauses": 382,
+      "bytes": 4399,
+      "audit": {
+        "coveredByPrefix": [
+          1296,
+          1296,
+          1294
+        ],
+        "miss": [
+          "9977246790",
+          "9979246790"
+        ]
+      }
+    }
+  ]
+}
