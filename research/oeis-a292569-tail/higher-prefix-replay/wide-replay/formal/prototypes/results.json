@@ -1,0 +1,60 @@
+{
+  "A292569_two_digit_orbit_stats.json": {
+    "scope": "Exhaustive arithmetic orbit-transfer proof-of-concept for padded suffixes with at most two distinct digits; no complete Lean claim.",
+    "suffixes": 46000,
+    "tests": 745209,
+    "representativeWitnessRows": 10185,
+    "minOrbit": 1,
+    "maxOrbit": 126,
+    "fallback": 0,
+    "sha256": "8bfc1c9165f8b2623e6f9acb7e05c04bc453485108de2d7899cd92f52e7397d4"
+  },
+  "A292569_three_digit_orbit_stats.json": {
+    "scope": "Exhaustive arithmetic orbit-transfer proof-of-concept for padded suffixes with at most three distinct digits; no complete Lean claim.",
+    "suffixes": 6763600,
+    "tests": 103524489,
+    "representativeWitnessRows": 768091,
+    "minOrbit": 1,
+    "maxOrbit": 1680,
+    "fallback": 0,
+    "sha256": "48dc9fdce5da5a038911e50fd1e6299552595b738f530ba6c4ddd0c065542796"
+  },
+  "A292569_09_global_witnesses.json": {
+    "scope": "All 1024 padded width-ten suffixes with digits among 0 and 9, computational global witness cover for the H2 sufficient masks.",
+    "checked": 9225,
+    "choice": [
+      [
+        8947236510,
+        5761
+      ],
+      [
+        1036425789,
+        2334
+      ],
+      [
+        1062573894,
+        759
+      ],
+      [
+        2895367041,
+        214
+      ],
+      [
+        6104537289,
+        102
+      ],
+      [
+        1249635870,
+        35
+      ],
+      [
+        7259683041,
+        16
+      ],
+      [
+        4968312750,
+        4
+      ]
+    ]
+  }
+}
