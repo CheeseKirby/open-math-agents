@@ -1,0 +1,7 @@
+# Synchronized affine Collatz mergers
+
+The reduced Collatz map is (T(n)=n/2) for even (n), and (T(n)=(3n+1)/2) for odd (n). The twelve families in [the Lean reduction](https://github.com/lefttosolve2/open-math-agents/pull/245480) arise from a smaller synchronized subproblem, merging (v) and (9v+2). This independent replay extends its certificate search to the first 22 synchronous steps.
+
+For fixed (k) and (0\le r<2^k), the first (k) parity decisions for (r+2^k q) are unchanged with (q\ge0). If (a) of these decisions are odd, then (T^k(r+2^kq)=T^k(r)+3^a q); this follows by induction, since after (j<k) steps the difference retains the factor (2^{k-j}). For the second initial value (9r+2+9\cdot2^k q), the corresponding change is (9\cdot3^b q). Hence equal endpoints at (q=0) and (a=b+2) certify every integer in that entire congruence class.
+
+Run `node collatz_sync_replay.cjs 22` to regenerate. The direct search enumerates all (2^{22}) initial residues; an independent BigInt checker then verifies the affine constant and slope and disjointness for every class. It found 36,127 disjoint infinite classes, covering 556,336 residues modulo (2^{22}). This is a certification of those affine families, **not** a Lean proof of the new larger table, and **not** a proof for all (v), H2, or the Collatz conjecture. Some instances could also be covered by other reductions; novelty for all 36,127 families is not claimed.
