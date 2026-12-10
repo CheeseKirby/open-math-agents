@@ -1,0 +1,100 @@
+{
+  "digit_count": 9,
+  "completed_leading": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "coverage_complete": true,
+  "suffixes": 163296000,
+  "tests": 1616630400,
+  "replays_by_leading": {
+    "0": [
+      {
+        "file": "A292569_cover_9_completed_leading_0.json",
+        "count": 16329600,
+        "tests": 163296000,
+        "sha256": "18d43b5cfe6c75793baaa63d7b967598974d33f5763e17594e9d1efc3dbcefa2"
+      }
+    ],
+    "1": [
+      {
+        "file": "A292569_cover_9_completed_leading_1.json",
+        "count": 16329600,
+        "tests": 163296000,
+        "sha256": "572221ccf685ad9b64d01bf45af82a7be179c2b22ca7161c6fd6b6826f9b2fb1"
+      }
+    ],
+    "2": [
+      {
+        "file": "A292569_cover_9_completed_leading_2.json",
+        "count": 16329600,
+        "tests": 163296000,
+        "sha256": "711fffdfb89c0907202e0aa434c379956585732acbbb98fa08a18e1d42f7123a"
+      }
+    ],
+    "3": [
+      {
+        "file": "A292569_cover_9_completed_leading_3.json",
+        "count": 16329600,
+        "tests": 163296000,
+        "sha256": "b73f3971fa1a1cf97f2e0581ee2fd788e03582dc620d8912b363f31d43f6f377"
+      }
+    ],
+    "4": [
+      {
+        "file": "A292569_cover_9_completed_leading_4.json",
+        "count": 16329600,
+        "tests": 163296000,
+        "sha256": "0354bd18b1e0eb679e6b0c963599f0a1b900cfac68ea13a353c4a51b9ff7a953"
+      }
+    ],
+    "5": [
+      {
+        "file": "A292569_cover_9_completed_leading_5.json",
+        "count": 16329600,
+        "tests": 163296000,
+        "sha256": "74b46ee78b6237cd2427c10e8fe8f90a5c4637c170b988d1ccda4e84980182bf"
+      }
+    ],
+    "6": [
+      {
+        "file": "A292569_cxx_fast_9_6.json",
+        "count": 16329600,
+        "tests": 163296000,
+        "sha256": "743d8d915525e30db6a3af5800c2f9abc62fbbca11f08d73c2c5f4d93e5387e1"
+      }
+    ],
+    "7": [
+      {
+        "file": "A292569_cxx_fast_9_7.json",
+        "count": 16329600,
+        "tests": 163296000,
+        "sha256": "55cc794e1b29f656332335f67fc4c65b4c6d4de88dc59669177064450a64b7f9"
+      }
+    ],
+    "8": [
+      {
+        "file": "A292569_cxx_fast_9_8.json",
+        "count": 16329600,
+        "tests": 163296000,
+        "sha256": "5e870db1b584199d0240f0c588d503d76f786e98596404513075eecb159b8a6d"
+      }
+    ],
+    "9": [
+      {
+        "file": "A292569_cxx_fast_9_9.json",
+        "count": 16329600,
+        "tests": 146966400,
+        "sha256": "edac66eb6db65ab8128489962debcc3e1144189131ee38f84e6d5af4eaddd177"
+      }
+    ]
+  }
+}
