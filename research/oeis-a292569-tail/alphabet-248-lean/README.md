@@ -1,0 +1,10 @@
+# OEIS A292569: H2 for decimal alphabet {2,4,8}
+
+The theorem `alphabet248_h2` proves the literal official H2 conclusion for every natural number n below 10^10 whose ten padded decimal positions contain only 2, 4 or 8. It assumes the actual padded-digit predicate, not externally provided witness-table membership. Ordinary combinatorics gives 3^10 = 59,049 such words and 1,062,882 applicable pivot/tail conditions; 55,980 contain all three digits. The cardinalities are not themselves Lean counting theorems. Both Boolean tail values apply because none of the words contains 9. This is a complete alphabet subfamily, not the whole H2 or an upstream proof submission.
+
+- `A292569LocalColumns`: locality of the exact digits under adding multiples of 10^k, and lift from checked low columns in either carry class.
+- `A292569Alphabet248Proof`: leading 2 or 4, using 27 fixed three-column witnesses; no upper completions enumerated.
+- `A292569Alphabet248Leading8`: forced overflow on leading 8; six maximal conservative requirements and 34 target outputs suffice. The verified checker handles 243 five-digit suffixes, and reconstructs actual valid pandigital addends.
+- `A292569Alphabet248All`: combines those theorems using actual numeral decomposition and covers every eligible word. The older 8848 ternary slice is included, not additive.
+
+The original official pinned module is OMAReductions.R_oeis_a292569_R1_H2_R1, source blob 8785a414a33ce8b3e7ce6ab2cb18d259cc78f389. Use Lean 4.33.1 and the project-pinned, already-built Mathlib and official OMA artifacts. Set LEAN_PATH to those build directories and run `bash replay.sh` (or set LEAN to the exact binary path first). The script builds sequentially, writes only package-local temporary outputs and prints each module's declared transitive axiom audit. The expected final axioms are propext, Classical.choice and Quot.sound; the generic locality lemmas use a subset. Local measured receipts are included; the portable shell wrapper was prepared after the successful local runs, not a new full replay.
