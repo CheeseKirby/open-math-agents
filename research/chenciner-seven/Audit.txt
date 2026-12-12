@@ -1,0 +1,36 @@
+Verified 88 module hashes from 4b489a4cf5273b2309d0cc32219ba3aa0ac4a10c
+Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+Checking Batch0.lean SHA256 af21f8687924971bad15a41e01b0cbf86d10abc718f0a49f8574b46b6f4d5841
+Checking Batch1.lean SHA256 b87058021cbfa9131c191dc9461d8b8e6abc4c47fde419a6ba7d9d47f1d7f3fa
+Audited CenteredCircle.AllN.eightTermCertificate_exact propext, Classical.choice, Quot.sound
+Audited CenteredCircle.AllN.certificate_margin_exact propext, Classical.choice, Quot.sound
+Audited CenteredCircle.AllN.certificate_margin_neg propext, Classical.choice, Quot.sound
+Audited CenteredCircle.AllN.scalar_endpoint_of_comparison propext, Classical.choice, Quot.sound
+Checking Batch2.lean SHA256 1086d788188aec846e14c8f298b5c0b23feaa26b3c6016b59faf68a6c36f7a7b
+Checking Batch3.lean SHA256 39976bac922a303f1a2b79ed3990b2b1e3145d43865e278302bb28bbb8670b89
+Checking Batch4.lean SHA256 9fd7f7b4d493f88004d9ca2f2b9e8055d44f821966c2144d69d029c6f2204e1f
+Audited ACS12.Configuration.rigidity_low propext, Classical.choice, Quot.sound
+Checking ChencinerSeven.lean SHA256 dc501099166702568607b247260ace80d2c44d783ffbab8be7878e1845097479
+Audited ACS12.Configuration.rigidity_low propext, Classical.choice, Quot.sound
+Audited ChencinerSeven.rigidity propext, Classical.choice, Quot.sound
+Checking HeptagonAudit.lean SHA256 b52dccabd5538639b80b8520c45fb653c8f088acef6e8dd34abddc967b3ac7d4
+Audited HeptagonAudit.example_central propext, Classical.choice, Quot.sound
+Audited HeptagonAudit.reverse_labels propext, Classical.choice, Quot.sound
+Audited HeptagonAudit.fixed_order_false propext, Classical.choice, Quot.sound
+Checking NewtonianBound.lean SHA256 408909981a22f4d73557689a958e2d3cbbcfb18de433e0a5a0d8ee7e88729031
+Audited Chenciner7.Newtonian.line_identity propext, Classical.choice, Quot.sound
+Audited Chenciner7.Newtonian.line_bound propext, Classical.choice, Quot.sound
+Audited Chenciner7.Newtonian.scalar_exclusion propext, Classical.choice, Quot.sound
+Audited Chenciner7.Newtonian.periodic_bound propext, Classical.choice, Quot.sound
+PASS 13 distinct declarations audited.
+Checking PR #227380 statement SHA256 65ace41553806134ba81ba4e8e711d237c08460fc32321d10f4caba51fda5947
+Checking PR #238773 statement SHA256 e5c012051961aa65907b681276873f9c4a5dd2f1bbc21cb10b36b0033b87e85c
+Checking Compare.lean SHA256 d86d94d61f5bf9b049995a16e332bfcd0914310bb31635622a0e49f99aa13460
+Audited ACS12.Configuration.rigidity_low propext, Classical.choice, Quot.sound
+Audited ChencinerSeven.rigidity propext, Classical.choice, Quot.sound
+Audited HeptagonAudit.example_central propext, Classical.choice, Quot.sound
+Audited HeptagonAudit.reverse_labels propext, Classical.choice, Quot.sound
+Audited HeptagonAudit.fixed_order_false propext, Classical.choice, Quot.sound
+Audited OMA.Physics.centered_cocircular_central_configurations_seven_bodies.main propext, Classical.choice, Quot.sound
+Audited OMA.Physics.centered_cocircular_central_configurations_seven_bodies.literalCounterexample propext, Classical.choice, Quot.sound
+PASS both statement comparisons.
