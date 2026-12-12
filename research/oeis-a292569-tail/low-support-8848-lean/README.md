@@ -1,0 +1,5 @@
+# A292569 H2: 8848 prefix with alphabet 2, 4, 8
+
+The theorem leading8848_h2 proves the literal official H2 conclusion on all 729 inputs obtained by appending six digits from {2,4,8} to 8848. No input contains 9, so the proof checks all nine pivots for both Boolean tail values, totaling 13,122 conditions. Arithmetic tests use the exact carry split, padded decimal digits, and ordinary pandigital addends. The coverage induction enumerates all such words; the fifteen concrete candidate addends are untrusted input data. This is a bounded research theorem, not the whole registered H2 and not an upstream submission.
+
+Replay with Lean 4.33.1: set LEAN_PATH to the built official OMAReductions.R_oeis_a292569_R1_H2_R1 (source blob 8785a414a33ce8b3e7ce6ab2cb18d259cc78f389) and pinned Mathlib dependency directories, then run lean --threads=1 A292569Exact8848Tree.lean. The source prints its transitive axiom audit. The local run exited 0 in 65.684 seconds, sampled peak working set 3,710,648,320 bytes, only propext / Classical.choice / Quot.sound.
