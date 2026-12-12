@@ -1,0 +1,4 @@
+exit=0 wall_s=21.3214871 sampled_peak_bytes=3776774144 sha=599826588389C7BC246DFA60E9EFDB085934CB993AB97E54F09C5CC703F9CFF0
+'OMA.R_oeis_a292569_R1_H2_R1.LocalColumns.Mixed1267All.mixed1267_all_leading7_h2' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
