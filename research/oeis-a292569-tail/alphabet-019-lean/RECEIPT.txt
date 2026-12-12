@@ -1,0 +1,4 @@
+exit=0 wall_s=42.1939438 sampled_peak_bytes=3867643904 sha=EDD6DB528A6182A553235C96E159E9F3F609B96727D39268AE9EFCDDAAA52D87
+'OMA.R_oeis_a292569_R1_H2_R1.LocalColumns.GenericPilot.alphabet019_h2' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
