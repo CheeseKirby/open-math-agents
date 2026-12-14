@@ -27,7 +27,7 @@ theorem exp_power_of_logs
       exact ha.algebraMap
   have hLin : LinearIndependent ℚ z := by
     rw [linearIndependent_fin2]
-    refine ⟨Complex.ofReal_ne_zero.mpr (pow_ne_zero n hx), ?_⟩
+    refine ⟨Complex.ofReal_ne_zero.mpr (isUnit_iff_ne_zero.mp ((isUnit_iff_ne_zero.mpr hx).pow n)), ?_⟩
     intro q hq
     change q • (↑(x ^ n) : ℂ) = (x : ℂ) * I at hq
     have hi := congrArg Complex.im hq
