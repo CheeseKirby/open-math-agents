@@ -69,6 +69,10 @@ The output directory contains `kernel.log` and `joint.ndjson`. To repeat the ind
 }
 ```
 
+## Reproduction result
+
+The clean rebuild with the published module name `JointImplication` passed fresh-kernel replay for 132,589 declarations and Nanoda for 134,157 declarations. Its `joint.ndjson` SHA-256 is `f7d5e509accd2f70dbef63430a2021d00a2611a9c3adba18f962a451ae4c5473`. The initial run recorded below used the temporary module name `AltImp1`. A line-by-line comparison of the two exports found exactly six changes, all occurrences of the module name in name-table strings. The printed conclusion and the list of axioms were identical.
+
 ## Independent receipt
 
 ```json
