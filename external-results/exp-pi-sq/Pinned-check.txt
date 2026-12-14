@@ -1,0 +1,9 @@
+theorem ExpPiSq.pinned : (∀ (ι : Type) (ℓ : ι → ℂ),
+    (∀ (i : ι), cexp (ℓ i) ∈ ℚ̄) → LinearIndependent ℚ ℓ → AlgebraicIndependent (↥ℚ̄) ℓ) →
+  Transcendental ℚ (Real.exp (Real.pi ^ 2)) :=
+fun logs =>
+  ExpPiSq.exp_power_of_logs logs Real.pi_ne_zero
+    (Eq.mpr (id (congrArg (fun _a => _a ∈ ℚ̄) exp_pi_mul_I)) (neg_mem (one_mem ℚ̄)))
+    (of_decide_eq_true (id (Eq.refl true)))
+'ExpPiSq.exp_power_of_logs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExpPiSq.pinned' depends on axioms: [propext, Classical.choice, Quot.sound]
